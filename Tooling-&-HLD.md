@@ -10,4 +10,4 @@
 * API design/build/documentation tools - [Swagger](https://swagger.io/) / [Apiary](https://apiary.io/) / [StopLight](https://stoplight.io/)
 
 # HLD
-![hld](images/srb-hld.png)
+![hld](https://github.com/lab-dexter/smart-recycling-bins/blob/cm-poc/images/srb-hld.png)
